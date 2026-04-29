@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteCode | Automated Coding with Precision</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-slate-200 antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass top-0 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-indigo-500 p-1.5 rounded-lg">
+                    <i data-lucide="code-2" class="text-white w-6 h-6"></i>
+                </div>
+                <span class="text-xl font-bold tracking-tight text-white">TasteCode</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
+                <a href="#features" class="hover:text-indigo-400 transition">Features</a>
+                <a href="#how-it-works" class="hover:text-indigo-400 transition">How it Works</a>
+                <a href="#pricing" class="hover:text-indigo-400 transition">Pricing</a>
+            </div>
+            <div>
+                <button class="bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2 rounded-full text-sm font-semibold transition">
+                    Get Started Free
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 px-6 overflow-hidden">
+        <!-- Background Glow -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-indigo-500/10 blur-[120px] rounded-full -z-10"></div>
+        
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-medium mb-6">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
+                </span>
+                New: TasteCode v2.0 is now in Beta
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight">
+                Automation with <br><span class="gradient-text">Exceptional Taste.</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg text-slate-400 mb-10 leading-relaxed">
+                Stop wrestling with boilerplate and unit tests. TasteCode by <strong class="text-indigo-300">AutoByTaste Lab</strong> automates the repetitive parts of development while maintaining your unique architectural style.
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                <button class="w-full md:w-auto bg-white text-slate-900 px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-200 transition flex items-center justify-center gap-2">
+                    Start Coding Now <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </button>
+                <button class="w-full md:w-auto glass text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/10 transition">
+                    View Documentation
+                </button>
+            </div>
+
+            <!-- Mockup Placeholder -->
+            <div class="mt-20 relative mx-auto max-w-5xl">
+                <div class="glass rounded-2xl p-2 shadow-2xl border-white/10">
+                    <div class="bg-[#020617] rounded-xl overflow-hidden aspect-video flex items-center justify-center">
+                        <div class="text-slate-500 flex flex-col items-center gap-4">
+                            <i data-lucide="terminal" class="w-12 h-12 opacity-20"></i>
+                            <p class="text-sm font-mono">[ Interface Preview: Automated Code Generation in Action ]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 px-6 bg-[#0a0f1d]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Engineered for Excellence</h2>
+                <p class="text-slate-400">Advanced automation tools that understand context, not just syntax.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass p-8 rounded-3xl hover:border-indigo-500/50 transition group">
+                    <div class="w-12 h-12 bg-indigo-500/20 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="zap" class="text-indigo-400 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Smart Boilerplate</h3>
+                    <p class="text-slate-400 leading-relaxed">Instantly generate production-ready scaffolding for React, Python, Go, and more.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass p-8 rounded-3xl hover:border-indigo-500/50 transition group">
+                    <div class="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="shield-check" class="text-purple-400 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Auto-Test Generation</h3>
+                    <p class="text-slate-400 leading-relaxed">TasteCode analyzes your logic to write comprehensive unit and integration tests automatically.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass p-8 rounded-3xl hover:border-indigo-500/50 transition group">
+                    <div class="w-12 h-12 bg-emerald-500/20 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="wand-2" class="text-emerald-400 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Style Alignment</h3>
+                    <p class="text-slate-400 leading-relaxed">The AI learns your team's "taste"—naming conventions, patterns, and architectural preferences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-6 text-center relative overflow-hidden">
+        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-full bg-indigo-600/5 blur-[100px] -z-10"></div>
+        <div class="max-w-3xl mx-auto glass p-12 rounded-[3rem] border-indigo-500/20">
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to elevate your workflow?</h2>
+            <p class="text-lg text-slate-400 mb-8">Join 5,000+ developers building better software with TasteCode.</p>
+            <button class="bg-indigo-600 hover:bg-indigo-500 text-white px-10 py-4 rounded-full font-bold text-lg transition shadow-lg shadow-indigo-500/25">
+                Get Started for Free
+            </button>
+            <p class="mt-6 text-sm text-slate-500">No credit card required. Setup in 2 minutes.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <div class="bg-slate-800 p-1 rounded">
+                    <i data-lucide="code-2" class="text-indigo-400 w-5 h-5"></i>
+                </div>
+                <span class="font-bold text-white tracking-tight">TasteCode</span>
+            </div>
+            <p class="text-slate-500 text-sm">
+                &copy; 2023 <span class="text-slate-300 font-semibold">AutoByTaste Lab</span>. All rights reserved.
+            </p>
+            <div class="flex gap-6">
+                <a href="#" class="text-slate-500 hover:text-white transition"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                <a href="#" class="text-slate-500 hover:text-white transition"><i data-lucide="github" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+      lucide.createIcons();
+    </script>
+</body>
+</html>

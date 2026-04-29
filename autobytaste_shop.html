@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoByTaste | Effortless Style, Automated</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display for elegance, Inter for modern readability -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, .brand-font { font-family: 'Playfair Display', serif; }
+        
+        .sale-badge {
+            background: linear-gradient(90deg, #ef4444, #f87171);
+        }
+        .product-card img {
+            transition: transform 0.5s ease;
+        }
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-[#faf9f6] text-slate-900 antialiased">
+
+    <!-- 1. ANNOUNCEMENT BAR -->
+    <div class="bg-black text-white py-2 px-4 text-center text-xs font-bold uppercase tracking-widest">
+        🚀 SEASON SALE: UP TO 50% OFF EVERYTHING | USE CODE: <span class="text-red-400">TASTE50</span>
+    </div>
+
+    <!-- 2. HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Mobile Menu Toggle (Hidden on Desktop) -->
+            <div class="md:hidden">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </div>
+
+            <!-- Brand Logo -->
+            <div class="text-2xl font-black tracking-tighter brand-font italic">
+                AutoBy<span class="text-red-500">Taste</span>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <ul class="hidden md:flex gap-8 text-sm font-semibold uppercase tracking-widest text-slate-600">
+                <li><a href="#" class="hover:text-black transition">New Arrivals</a></li>
+                <li><a href="#" class="hover:text-red-500 transition">Men</a></li>
+                <li><a href="#" class="hover:text-red-500 transition">Women</a></li>
+                <li><a href="#" class="text-red-600 font-bold">Sale</a></li>
+            </ul>
+
+            <!-- User Actions -->
+            <div class="flex items-center gap-5 text-slate-700">
+                <button class="hover:text-black transition"><i data-lucide="search" class="w-5 h-5"></i></button>
+                <button class="hidden sm:block hover:text-black transition"><i data-lucide="user" class="w-5 h-5"></i></button>
+                <button class="relative hover:text-black transition">
+                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                    <span class="absolute -top-2 -right-2 bg-red-500 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">3</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 3. HERO SECTION -->
+    <section class="relative h-[80vh] flex items-center overflow-hidden bg-slate-200">
+        <!-- Background Image Placeholder -->
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=80" 
+             class="absolute inset-0 w-full h-full object-cover opacity-80" alt="Fashion Hero">
+        
+        <div class="relative max-w-7xl mx-auto px-6 w-full">
+            <div class="max-w-xl bg-white/90 p-8 md:p-12 backdrop-blur-sm border border-white/20 shadow-2xl">
+                <h2 class="text-red-500 font-bold uppercase tracking-[0.3em] text-sm mb-4">The Summer Drop</h2>
+                <h1 class="text-5xl md:text-7xl font-black leading-tight mb-6">
+                    Style, <br>Automated.
+                </h1>
+                <p class="text-slate-600 text-lg mb-8 leading-relaxed">
+                    Effortless fashion curated for your unique taste. Discover the collection that defines the modern era.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#shop" class="bg-black text-white px-8 py-4 font-bold uppercase tracking-widest hover:bg-red-600 transition duration-300">
+                        Shop Sale
+                    </a>
+                    <a href="#" class="border border-black px-8 py-4 font-bold uppercase tracking-widest hover:bg-black hover:text-white transition duration-300">
+                        Lookbook
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. BODY / PRODUCT GRID -->
+    <main id="shop" class="max-w-7xl mx-auto px-6 py-24">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+            <div>
+                <h2 class="text-4xl font-bold brand-font mb-2">Featured Sale Items</h2>
+                <p class="text-slate-500 italic">Curated selections just for you.</p>
+            </div>
+            <a href="#" class="text-sm font-bold uppercase border-b-2 border-red-500 pb-1 hover:text-red-500 transition">View All Products</a>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <!-- Product 1 -->
+            <div class="product-card group cursor-pointer">
+                <div class="relative overflow-hidden bg-slate-200 aspect-[3/4] rounded-sm mb-4">
+                    <span class="absolute top-4 left-4 z-10 sale-badge text-white text-[10px] font-black px-3 py-1 uppercase tracking-tighter">Sale</span>
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be06c6c6d2e?auto=format&fit=crop&w=600&q=80" 
+                         class="w-full h-full object-cover" alt="Product">
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <button class="bg-white text-black px-6 py-3 font-bold uppercase text-xs transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Quick Add</button>
+                    </div>
+                </div>
+                <h3 class="font-semibold text-slate-800 mb-1">Classic Trench Coat</h3>
+                <div class="flex gap-2 items-center">
+                    <span class="text-red-600 font-bold">$89.00</span>
+                    <span class="text-slate-400 text-sm line-through">$145.00</span>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card group cursor-pointer">
+                <div class="relative overflow-hidden bg-slate-200 aspect-[3/4] rounded-sm mb-4">
+                    <img src="https://images.unsplash.com/photo-1515886657588-db7f9a1463d9?auto=format&fit=crop&w=600&q=80" 
+                         class="w-full h-full object-cover" alt="Product">
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <button class="bg-white text-black px-6 py-3 font-bold uppercase text-xs py-3 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Quick Add</button>
+                    </div>
+                </div>
+                <h3 class="font-semibold text-slate-800 mb-1">Essential White Tee</h3>
+                <div class="flex gap-2 items-center">
+                    <span class="text-red-600 font-bold">$25.00</span>
+                    <span class="text-slate-400 text-sm line-through">$40.00</span>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card group cursor-pointer">
+                <div class="relative overflow-hidden bg-slate-200 aspect-[3/4] rounded-sm mb-4">
+                    <span class="absolute top-4 left-4 z-10 sale-badge text-white text-[10px] font-black px-3 py-1 uppercase tracking-tighter">Sale</span>
+                    <img src="https://images.unsplash.com/photo-1584308666744-24d00b21b4c2?auto=format&fit=crop&w=600&q=80" 
+                         class="w-full h-full object-cover" alt="Product">
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <button class="bg-white text-black px-6 py-3 font-bold uppercase text-xs py-3 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Quick Add</button>
+                    </div>
+                </div>
+                <h3 class="font-semibold text-slate-800 mb-1">Denim Jacket V2</h3>
+                <div class="flex gap-2 items-center">
+                    <span class="text-red-600 font-bold">$65.00</span>
+                    <span class="text-slate-400 text-sm line-through">$95.00</span>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card group cursor-pointer">
+                <div class="relative overflow-hidden bg-slate-200 aspect-[3/4] rounded-sm mb-4">
+                    <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680bcda?auto=format&fit=crop&w=600&q=80" 
+                         class="w-full h-full object-cover" alt="Product">
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <button class="bg-white text-black px-6 py-3 font-bold uppercase text-xs py-3 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Quick Add</button>
+                    </div>
+                </div>
+                <h3 class="font-semibold text-slate-800 mb-1">Urban Streetwear Set</h3>
+                <div class="flex gap-2 items-center">
+                    <span class="text-red-600 font-bold">$110.00</span>
+                    <span class="text-slate-400 text-sm line-through">$180.00</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- 5. NEWSLETTER SECTION -->
+    <section class="bg-black py-20 px-6">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-white text-3xl md:text-4xl font-bold mb-6">Join the Taste Club</h2>
+            <p class="text-slate-400 mb-10 italic">Be the first to know about new drops and exclusive automated offers.</p>
+            <form class="flex flex-col sm:flex-row gap-4">
+                <input type="email" placeholder="Enter your email address" 
+                       class="flex-1 px-6 py-4 bg-white/5 border border-white/20 rounded-sm text-white focus:outline-none focus:border-red-500 transition">
+                <button class="bg-white text-black font-bold uppercase tracking-widest px-8 py-4 hover:bg-red-500 hover:text-white transition duration-300">
+                    Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER -->
+    <footer class="bg-white border-t border-slate-200 pt-16 pb-8 px-6 text-slate-600">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <!-- Brand Info -->
+            <div class="col-span-1 md:col-span-1">
+                <div class="text-2xl font-black brand-font italic text-black mb-6">
+                    AutoBy<span class="text-red-500">Taste</span>
+                </div>
+                <p class="text-sm leading-relaxed">
+                    Automating the future of fashion. High-quality, curated pieces delivered to your doorstep with zero effort.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-black font-bold uppercase tracking-widest text-xs mb-6">Shop</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#" class="hover:text-red-500 transition">All Collections</a></li>
+                    <li><a href="#" class="hover:text-red-500 transition">Men's Wear</a></li>
+                    <li><a href="#" class="hover:text-red-500 transition">Women's Wear</a></li>
+                    <li><a href="#" class="hover:text-red-500 transition">Accessories</a></li>
+                </ul>
+            </div>
+
+            <!-- Support -->
+            <div>
+                <h4 class="text-black font-bold uppercase tracking-widest text-xs mb-6">Support</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#" class="hover:text-red-500 transition">Shipping Policy</a></li>
+                    <li><a href="#" class="hover:text-red-500 transition">Returns & Exchanges</a></li>
+                    <li><a href="#" class="hover:text-red-500 transition">Size Guide</a></li>
+                    <li><a href="#" class="hover:text-red-500 transition">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Social -->
+            <div>
+                <h4 class="text-black font-bold uppercase tracking-widest text-xs mb-6">Follow the Taste</h4>
+                <div class="flex gap-4">
+                    <a href="#" class="p-2 bg-slate-100 rounded-full hover:bg-red-500 hover:text-white transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#" class="p-2 bg-slate-100 rounded-full hover:bg-red-500 hover:text-white transition"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                    <a href="#" class="p-2 bg-slate-100 rounded-full hover:bg-red-500 hover:text-white transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium uppercase tracking-widest">
+            <p>&copy; 2023 AutoByTaste Lab. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-black transition">Privacy</a>
+                <a href="#" class="hover:text-black transition">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+      lucide.createIcons();
+    </script>
+</body>
+</html>

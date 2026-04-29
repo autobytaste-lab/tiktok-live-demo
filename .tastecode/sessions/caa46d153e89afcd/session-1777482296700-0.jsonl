@@ -1,0 +1,2 @@
+{"created_at_ms":1777482296699,"model":"google/gemma-4-31b","session_id":"session-1777482296700-0","type":"session_meta","updated_at_ms":1777482309053,"version":1,"workspace_root":"/Users/dev/workspace/tiktoklive"}
+{"message":{"role":"user","blocks":[{"type":"text","text":"create landing page about toeic teching"}]},"type":"message"}

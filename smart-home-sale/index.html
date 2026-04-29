@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHome Sale | Upgrade Your Life</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="flex items-center justify-between px-6 py-4 bg-white shadow-sm sticky top-0 z-50">
+        <div class="text-2xl font-bold text-indigo-600 flex items-center gap-2">
+            <i class="fas fa-home"></i> SmartHome <span class="text-gray-800">Sale</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#products" class="hover:text-indigo-600 transition">Products</a>
+            <a href="#benefits" class="hover:text-indigo-600 transition">Benefits</a>
+            <a href="#testimonials" class="hover:text-indigo-600 transition">Reviews</a>
+        </div>
+        <a href="#shop" class="bg-indigo-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-indigo-700 transition shadow-md">Shop Now</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-white pt-16 pb-32 lg:pt-32 lg:pb-52">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <span class="inline-block py-1 px-3 rounded-full bg-indigo-100 text-indigo-600 text-sm font-bold mb-4 uppercase tracking-wider">Limited Time Offer</span>
+                <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-6">
+                    Upgrade Your Home, <br><span class="text-indigo-600">Simplify Your Life.</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-10 max-w-xl mx-auto lg:mx-0">
+                    Experience the future of living with our exclusive Smart Home Sale. Save up to 40% on lighting, security, and energy management systems.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#products" class="px-8 py-4 bg-indigo-600 text-white rounded-xl font-bold text-lg hover:bg-indigo-700 transition shadow-lg transform hover:-translate-y-1">Explore Deals</a>
+                    <a href="#benefits" class="px-8 py-4 border-2 border-gray-300 text-gray-700 rounded-xl font-bold text-lg hover:bg-gray-50 transition">Learn More</a>
+                </div>
+                <div class="mt-8 flex items-center justify-center lg:justify-start gap-4 text-sm text-gray-500">
+                    <span><i class="fas fa-check text-green-500 mr-2"></i> Free Shipping</span>
+                    <span><i class="fas fa-check text-green-500 mr-2"></i> 2 Year Warranty</span>
+                </div>
+            </div>
+            <div class="lg:w-1/2 relative">
+                <!-- Image Placeholder -->
+                <div class="relative z-10 w-full h-[400px] lg:h-[500px] bg-indigo-200 rounded-3xl overflow-hidden shadow-2xl flex items-center justify-center text-indigo-400">
+                    <i class="fas fa-house-laptop text-9xl opacity-50"></i>
+                    <!-- In a real scenario, an <img> tag would go here -->
+                </div>
+                <!-- Decorative elements -->
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-indigo-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sale Countdown / Banner -->
+    <section class="gradient-bg py-12 text-white text-center overflow-hidden relative">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-8">The Grand Smart Home Sale Ends In:</h2>
+            <div class="flex justify-center gap-4 md:gap-10 text-center">
+                <div class="bg-white/20 backdrop-blur-md p-4 rounded-lg w-20 md:w-32">
+                    <span id="days" class="text-3xl md:text-5xl font-bold block">00</span>
+                    <span class="text-xs uppercase font-semibold opacity-80">Days</span>
+                </div>
+                <div class="bg-white/20 backdrop-blur-md p-4 rounded-lg w-20 md:w-32">
+                    <span id="hours" class="text-3xl md:text-5xl font-bold block">00</span>
+                    <span class="text-xs uppercase font-semibold opacity-80">Hours</span>
+                </div>
+                <div class="bg-white/20 backdrop-blur-md p-4 rounded-lg w-20 md:w-32">
+                    <span id="minutes" class="text-3xl md:text-5xl font-bold block">00</span>
+                    <span class="text-xs uppercase font-semibold opacity-80">Mins</span>
+                </div>
+                <div class="bg-white/20 backdrop-blur-md p-4 rounded-lg w-20 md:w-32">
+                    <span id="seconds" class="text-3xl md:text-5xl font-bold block">00</span>
+                    <span class="text-xs uppercase font-semibold opacity-80">Secs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="products" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6 text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">Featured Smart Deals</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Premium smart home devices at prices you won't find anywhere else. Upgrade your ecosystem today.</p>
+        </div>
+
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Product 1 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl transition group border border-gray-100">
+                <div class="h-48 bg-gray-100 rounded-xl mb-6 flex items-center justify-center text-gray-300 group-hover:bg-indigo-50 transition duration-300">
+                    <i class="fas fa-lightbulb text-6xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Smart Lighting Kit</h3>
+                <p class="text-gray-500 mb-4">Set the mood with 16 million colors and voice control integration.</p>
+                <div class="flex items-center justify-between mt-auto">
+                    <div>
+                        <span class="text-2xl font-bold text-indigo-600">9.99</span>
+                        <span class="text-sm text-gray-400 line-through ml-2">29.99</span>
+                    </div>
+                    <button class="p-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition shadow-md">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl transition group border border-gray-100">
+                <div class="h-48 bg-gray-100 rounded-xl mb-6 flex items-center justify-center text-gray-300 group-hover:bg-indigo-50 transition duration-300">
+                    <i class="fas fa-shield-alt text-6xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">UltraGuard Security Cam</h3>
+                <p class="text-gray-500 mb-4">AI-powered motion detection and 4K night vision for total peace of mind.</p>
+                <div class="flex items-center justify-between mt-auto">
+                    <div>
+                        <span class="text-2xl font-bold text-indigo-600">59.99</span>
+                        <span class="text-sm text-gray-400 line-through ml-2">19.99</span>
+                    </div>
+                    <button class="p-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition shadow-md">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl transition group border border-gray-100">
+                <div class="h-48 bg-gray-100 rounded-xl mb-6 flex items-center justify-center text-gray-300 group-hover:bg-indigo-50 transition duration-300">
+                    <i class="fas fa-thermometer-half text-6xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">EcoTemp Smart Thermostat</h3>
+                <p class="text-gray-500 mb-4">Save up to 20% on energy bills with adaptive learning climate control.</p>
+                <div class="flex items-center justify-between mt-auto">
+                    <div>
+                        <span class="text-2xl font-bold text-indigo-600">29.99</span>
+                        <span class="text-sm text-gray-400 line-through ml-2">89.99</span>
+                    </div>
+                    <button class="p-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition shadow-md">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-24 bg-white">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-8">
+                <div class="p-6 rounded-2xl bg-indigo-50 border border-indigo-100 text-center">
+                    <i class="fas fa-bolt text-3xl text-indigo-600 mb-4"></i>
+                    <h4 class="text-lg font-bold mb-2">Energy Efficient</h4>
+                    <p class="text-sm text-gray-600">Lower your carbon footprint and monthly utility bills.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-indigo-50 border border-indigo-100 text-center">
+                    <i class="fas fa-lock text-3xl text-indigo-600 mb-4"></i>
+                    <h4 class="text-lg font-bold mb-2">Enhanced Security</h4>
+                    <p class="text-sm text-gray-600">Keep your family safe with real-time alerts and monitoring.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-indigo-50 border border-indigo-100 text-center">
+                    <i class="fas fa-magic text-3xl text-indigo-600 mb-4"></i>
+                    <h4 class="text-lg font-bold mb-2">Pure Convenience</h4>
+                    <p class="text-sm text-gray-600">Control your entire home from a single app or your voice.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-indigo-50 border border-indigo-100 text-center">
+                    <i class="fas fa-heart text-3xl text-indigo-600 mb-4"></i>
+                    <h4 class="text-lg font-bold mb-2">Better Wellness</h4>
+                    <p class="text-sm text-gray-600">Optimize lighting and temperature for better sleep and health.</p>
+                </div>
+            </div>
+            <div class="lg:w-1/2">
+                <h2 class="text-4xl font-bold mb-6 leading-tight">Why Switch to <br> a Smart Home?</h2>
+                <p class="text-gray-600 text-lg mb-8">
+                    The transition to a smart home isn't just about cool gadgets; it's about creating an environment that adapts to your needs. From waking up to the gentle glow of simulated sunlight to arriving at a perfectly cooled house, every detail is designed for you.
+                </p>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start gap-3 font-medium">
+                        <i class="fas fa-check-circle text-indigo-600 mt-1"></i> <span>Integration with Alexa, Google Home & Apple HomeKit</span>
+                    </li>
+                    <li class="flex items-start gap-3 font-medium">
+                        <i class="fas fa-check-circle text-indigo-600 mt-1"></i> <span>Easy DIY installation in under 30 minutes</span>
+                    </li>
+                    <li class="flex items-start gap-3 font-medium">
+                        <i class="fas fa-check-circle text-indigo-600 mt-1"></i> <span>Secure end-to-end encryption for all devices</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-24 bg-gray-50 overflow-hidden">
+        <div class="container mx-auto px-6 text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">Loved by Thousands</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Don't just take our word for it. See what other homeowners are saying about their upgraded lifestyles.</p>
+        </div>
+
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm italic border border-gray-100 relative">
+                <i class="fas fa-quote-left text-4xl text-indigo-100 absolute top-4 left-4"></i>
+                <p class="text-gray-600 mb-6 relative z-10">"The EcoTemp thermostat paid for itself in just three months. I've never seen my electricity bill this low!"</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-indigo-200 rounded-full overflow-hidden"></div>
+                    <span class="font-bold">— Sarah J., Homeowner</span>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm italic border border-gray-100 relative">
+                <i class="fas fa-quote-left text-4xl text-indigo-100 absolute top-4 left-4"></i>
+                <p class="text-gray-600 mb-6 relative z-10">"Installing the security cameras was a breeze. I feel so much more secure when I'm traveling for work."</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-indigo-200 rounded-full overflow-hidden"></div>
+                    <span class="font-bold">— Mark T., Tech Enthusiast</span>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm italic border border-gray-100 relative">
+                <i class="fas fa-quote-left text-4xl text-indigo-100 absolute top-4 left-4"></i>
+                <p class="text-gray-600 mb-6 relative z-10">"The lighting kit completely changed the atmosphere of my living room. The colors are vibrant and intuitive."</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-indigo-200 rounded-full overflow-hidden"></div>
+                    <span class="font-bold">— Elena R., Interior Designer</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-2xl font-bold text-indigo-400 flex items-center gap-2 mb-6">
+                    <i class="fas fa-home"></i> SmartHome Sale
+                </div>
+                <p class="text-gray-400 max-w-sm mb-6">
+                    Leading the way in sustainable, secure, and seamless home automation. Join thousands of happy customers today.
+                </p>
+                <div class="flex gap-4 text-2xl">
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 uppercase text-sm tracking-widest">Quick Links</h5>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="#products" class="hover:text-white transition">Shop All</a></li>
+                    <li><a href="#" class="hover:text-white transition">Shipping Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Warranty Info</a></li>
+                    <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 uppercase text-sm tracking-widest">Newsletter</h5>
+                <p class="text-gray-400 mb-4">Get the latest deals in your inbox.</p>
+                <form class="flex gap-2">
+                    <input type="email" placeholder="Email" class="bg-gray-800 text-white px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 w-full">
+                    <button class="bg-indigo-600 px-4 py-2 rounded-lg hover:bg-indigo-700 transition"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container mx-auto px-6 mt-12 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+            &copy; 2023 SmartHome Sale. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Simple Countdown Timer Logic
+        function updateCountdown() {
+            const targetDate = new Date();
+            targetDate.setDate(targetDate.getDate() + 7); // Set to 7 days from now for demo
+
+            function refresh() {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = days.toString().padStart(2, '0');
+                document.getElementById('hours').innerText = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').innerText = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').innerText = seconds.toString().padStart(2, '0');
+            }
+
+            setInterval(refresh, 1000);
+            refresh();
+        }
+        updateCountdown();
+    </script>
+</body>
+</html>
